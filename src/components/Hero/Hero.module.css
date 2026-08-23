@@ -1,0 +1,157 @@
+.hero {
+  position: relative;
+  background: linear-gradient(180deg, var(--navy-deep) 0%, var(--navy) 100%);
+  padding: 76px 0 0;
+  overflow: hidden;
+}
+
+.stripes {
+  position: absolute;
+  inset: 0;
+  opacity: 0.06;
+  background: repeating-linear-gradient(
+    -35deg,
+    var(--white) 0px,
+    var(--white) 2px,
+    transparent 2px,
+    transparent 42px
+  );
+  pointer-events: none;
+}
+
+.grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 56px;
+  align-items: center;
+  padding-bottom: 64px;
+}
+
+.copy {
+  padding-top: 20px;
+}
+
+.pennantBadge {
+  margin-bottom: 22px;
+}
+
+.headline {
+  font-size: clamp(52px, 7vw, 92px);
+  color: var(--white);
+  letter-spacing: 0.01em;
+}
+
+.headlineAccent {
+  color: var(--red);
+}
+
+.sub {
+  margin-top: 22px;
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.75);
+  max-width: 480px;
+  line-height: 1.65;
+}
+
+.actions {
+  display: flex;
+  gap: 16px;
+  margin-top: 34px;
+  flex-wrap: wrap;
+}
+
+.scoreboard {
+  margin-top: 52px;
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  gap: 32px;
+  padding-top: 28px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.statValue {
+  font-family: var(--font-score);
+  font-weight: 700;
+  font-size: 28px;
+  color: var(--gold);
+  letter-spacing: 0.01em;
+  font-variant-numeric: tabular-nums;
+}
+
+.statLabel {
+  font-family: var(--font-score);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.visual {
+  position: relative;
+}
+
+.frame {
+  position: relative;
+  border: 3px solid rgba(255, 255, 255, 0.15);
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.6);
+}
+
+.frame img {
+  width: 100%;
+  height: 460px;
+  object-fit: cover;
+}
+
+.frameTag {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  background: var(--red);
+  color: var(--white);
+  font-family: var(--font-score);
+  font-weight: 600;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 8px 14px;
+  border-radius: 3px;
+}
+
+@media (max-width: 980px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .frame img {
+    height: 320px;
+  }
+
+  .scoreboard {
+    grid-template-columns: repeat(2, auto);
+    row-gap: 24px;
+  }
+}
+
+@media (max-width: 560px) {
+  .hero {
+    padding-top: 8px;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+
+  .actions .btn {
+    width: 100%;
+  }
+}

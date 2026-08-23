@@ -1,0 +1,42 @@
+.bar {
+  display: none;
+}
+
+@media (max-width: 720px) {
+  .bar {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 200;
+    padding: 12px 14px calc(12px + env(safe-area-inset-bottom));
+    gap: 10px;
+    background: var(--navy-deep);
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .call,
+  .estimate {
+    flex: 1;
+    text-align: center;
+    font-family: var(--font-score);
+    font-weight: 600;
+    font-size: 14.5px;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    padding: 14px 10px;
+    border-radius: 4px;
+  }
+
+  .call {
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    color: var(--white);
+  }
+
+  .estimate {
+    background: var(--red);
+    color: var(--white);
+  }
+}

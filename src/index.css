@@ -1,0 +1,228 @@
+:root {
+  /* Palette — pulled from the All-Star crest: deep navy, Old Glory red, chrome white, all-star gold */
+  --navy: #12213d;
+  --navy-deep: #0a1424;
+  --steel: #3f4f78;
+  --red: #c8102e;
+  --red-dark: #970d24;
+  --cream: #f6f4ee;
+  --white: #ffffff;
+  --gold: #c9a24b;
+  --ink: #0c1526;
+  --line: rgba(12, 21, 38, 0.12);
+
+  /* Type */
+  --font-display: "Bebas Neue", "Arial Narrow", sans-serif;
+  --font-score: "Oswald", "Arial Narrow", sans-serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --radius: 4px;
+  --shadow-card: 0 12px 30px -14px rgba(10, 20, 40, 0.35);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+h1, h2, h3, h4 {
+  margin: 0;
+  font-family: var(--font-display);
+  letter-spacing: 0.01em;
+  font-weight: 400;
+  color: var(--navy);
+  line-height: 1;
+}
+
+p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.container {
+  width: 100%;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section {
+  padding: 96px 0;
+  scroll-margin-top: 84px;
+}
+
+@media (max-width: 720px) {
+  .section {
+    padding: 64px 0;
+  }
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-score);
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+
+.eyebrow::before {
+  content: "";
+  width: 16px;
+  height: 2px;
+  background: var(--red);
+  display: inline-block;
+}
+
+.section-title {
+  font-size: clamp(34px, 5vw, 52px);
+  margin-top: 10px;
+  color: var(--navy);
+}
+
+.section-sub {
+  font-family: var(--font-body);
+  font-size: 17px;
+  color: var(--steel);
+  max-width: 560px;
+  line-height: 1.65;
+  margin-top: 14px;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: var(--font-score);
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  padding: 15px 30px;
+  border-radius: var(--radius);
+  border: 2px solid transparent;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease, color 0.15s ease;
+  white-space: nowrap;
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn-primary {
+  background: var(--red);
+  color: var(--white);
+  box-shadow: 0 10px 24px -10px rgba(200, 16, 46, 0.6);
+}
+
+.btn-primary:hover {
+  background: var(--red-dark);
+}
+
+.btn-secondary {
+  background: transparent;
+  border-color: rgba(255, 255, 255, 0.4);
+  color: var(--white);
+}
+
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: var(--white);
+}
+
+.btn-outline-navy {
+  background: transparent;
+  border-color: var(--navy);
+  color: var(--navy);
+}
+
+.btn-outline-navy:hover {
+  background: var(--navy);
+  color: var(--white);
+}
+
+/* Pennant ribbon divider — the site's signature motif, echoing the crest's ribbon banner */
+.pennant {
+  position: relative;
+  display: inline-block;
+  background: var(--red);
+  color: var(--white);
+  font-family: var(--font-score);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 13px;
+  padding: 8px 22px;
+}
+
+.pennant::before,
+.pennant::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 0;
+  height: 0;
+  border-top: 15px solid var(--red);
+  border-bottom: 15px solid var(--red);
+}
+
+.pennant::before {
+  left: -11px;
+  border-left: 11px solid transparent;
+}
+
+.pennant::after {
+  right: -11px;
+  border-right: 11px solid transparent;
+}
+
+/* Star glyph used sparingly as an accent, echoing the crest */
+.star-accent {
+  color: var(--gold);
+}
+
+:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

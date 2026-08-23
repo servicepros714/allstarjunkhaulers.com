@@ -1,0 +1,22 @@
+.areas {
+  background: var(--white);
+}
+
+.list {
+  margin-top: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.chip {
+  font-family: var(--font-score);
+  font-size: 13.5px;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  color: var(--navy);
+  background: var(--cream);
+  border: 1px solid var(--line);
+  padding: 10px 20px;
+  border-radius: 3px;
+}

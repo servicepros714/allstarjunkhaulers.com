@@ -1,0 +1,62 @@
+.pricing {
+  background: var(--navy);
+  text-align: center;
+}
+
+.pricing :global(.section-title) {
+  color: var(--white);
+}
+
+.pricing :global(.eyebrow) {
+  justify-content: center;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.subCenter {
+  color: rgba(255, 255, 255, 0.7);
+  text-align: center;
+}
+
+.checklist {
+  list-style: none;
+  margin: 48px 0 44px;
+  padding: 0;
+  display: inline-flex;
+  flex-direction: column;
+  gap: 18px;
+  text-align: left;
+}
+
+.checkItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  font-size: 17px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.checkMark {
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--red);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+@media (max-width: 560px) {
+  .checkItem {
+    font-size: 15.5px;
+  }
+}
